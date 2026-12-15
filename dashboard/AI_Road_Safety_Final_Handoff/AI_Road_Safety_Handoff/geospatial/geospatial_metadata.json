@@ -1,0 +1,25 @@
+{
+    "project": "AI Road Safety and Emergency Response System",
+    "geospatial_modules": [
+        "Accident Hotspots Analysis",
+        "Historical Area Priority Analysis",
+        "Hospital Recommendation",
+        "Emergency Route Optimization",
+        "Estimated Emergency Travel Time"
+    ],
+    "outputs": {
+        "accident_hotspots": "accident_hotspots.csv",
+        "high_risk_areas": "high_risk_areas.csv",
+        "risk_summary": "risk_summary.csv",
+        "hospitals": "hospitals.csv",
+        "hospital_recommendations": "hospital_recommendations.csv",
+        "emergency_routes": "emergency_routes.csv",
+        "road_network": "nyc_road_network.graphml"
+    },
+    "limitations": [
+        "Historical priority score is not crash probability",
+        "Hospital capacity and specialty data may be incomplete",
+        "Route travel time is estimated, not live traffic",
+        "Current route test covers one incident location and three candidate hospitals"
+    ]
+}

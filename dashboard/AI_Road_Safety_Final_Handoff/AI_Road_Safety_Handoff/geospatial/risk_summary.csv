@@ -1,0 +1,4 @@
+risk_level,geographic_cells,total_accidents,injured_persons,fatal_persons,average_priority_score
+High,39,3923,2427,38,85.4221138057345
+Low,809,28242,11707,40,37.33736116777387
+Medium,776,49237,26324,126,61.48532522789599

@@ -1,0 +1,147 @@
+{
+  "source_rows": 93080,
+  "source": "NYC 2022 merged crash data",
+  "target_definition": {
+    "0": "no recorded injuries or deaths",
+    "1": "at least one injury and no death",
+    "2": "at least one death"
+  },
+  "target_caveat": "Outcome-based proxy, NOT US Accidents severity or accident occurrence risk",
+  "features": [
+    "latitude",
+    "longitude",
+    "crash_hour",
+    "crash_month",
+    "road_length_ft",
+    "n_segments",
+    "mean_speed",
+    "max_speed",
+    "highway_share",
+    "bridge_tunnel_share",
+    "bike_lane_share",
+    "truck_route_share",
+    "mean_travel_lanes",
+    "mean_street_width",
+    "two_way_share",
+    "snow_critical_share",
+    "speed_missing_share",
+    "temperature_2m",
+    "relative_humidity",
+    "precipitation",
+    "rain",
+    "snowfall",
+    "weather_code",
+    "wind_speed",
+    "rain_3h",
+    "snow_24h",
+    "black_ice",
+    "borough",
+    "crash_weekday"
+  ],
+  "numeric_features": [
+    "latitude",
+    "longitude",
+    "crash_hour",
+    "crash_month",
+    "road_length_ft",
+    "n_segments",
+    "mean_speed",
+    "max_speed",
+    "highway_share",
+    "bridge_tunnel_share",
+    "bike_lane_share",
+    "truck_route_share",
+    "mean_travel_lanes",
+    "mean_street_width",
+    "two_way_share",
+    "snow_critical_share",
+    "speed_missing_share",
+    "temperature_2m",
+    "relative_humidity",
+    "precipitation",
+    "rain",
+    "snowfall",
+    "weather_code",
+    "wind_speed",
+    "rain_3h",
+    "snow_24h",
+    "black_ice"
+  ],
+  "categorical_features": [
+    "borough",
+    "crash_weekday"
+  ],
+  "split_method": "chronological, calendar-day boundaries, approximately 70/15/15 by days",
+  "validation_starts": "2022-09-13T00:00:00.000000000",
+  "test_starts": "2022-11-07T00:00:00.000000000",
+  "splits": {
+    "train": {
+      "rows": 64916,
+      "class_counts": {
+        "0": 40815,
+        "1": 23944,
+        "2": 157
+      },
+      "first_datetime": "2022-01-01 00:00:00",
+      "last_datetime": "2022-09-12 23:30:00"
+    },
+    "validation": {
+      "rows": 14713,
+      "class_counts": {
+        "0": 8845,
+        "1": 5831,
+        "2": 37
+      },
+      "first_datetime": "2022-09-13 00:00:00",
+      "last_datetime": "2022-11-06 23:40:00"
+    },
+    "test": {
+      "rows": 13451,
+      "class_counts": {
+        "0": 8275,
+        "1": 5132,
+        "2": 44
+      },
+      "first_datetime": "2022-11-07 00:00:00",
+      "last_datetime": "2022-12-31 23:50:00"
+    }
+  },
+  "missing_pct": {
+    "latitude": 0.0,
+    "longitude": 0.0,
+    "crash_hour": 0.0,
+    "crash_month": 0.0,
+    "road_length_ft": 0.07,
+    "n_segments": 0.07,
+    "mean_speed": 0.07,
+    "max_speed": 0.07,
+    "highway_share": 0.07,
+    "bridge_tunnel_share": 0.07,
+    "bike_lane_share": 0.07,
+    "truck_route_share": 0.07,
+    "mean_travel_lanes": 0.07,
+    "mean_street_width": 0.07,
+    "two_way_share": 0.07,
+    "snow_critical_share": 0.07,
+    "speed_missing_share": 0.07,
+    "temperature_2m": 0.105,
+    "relative_humidity": 0.105,
+    "precipitation": 0.105,
+    "rain": 0.105,
+    "snowfall": 0.105,
+    "weather_code": 0.105,
+    "wind_speed": 0.105,
+    "rain_3h": 0.105,
+    "snow_24h": 0.105,
+    "black_ice": 0.105,
+    "borough": 29.915,
+    "crash_weekday": 0.0
+  },
+  "warnings": [
+    "Weather timestamp/location representativeness not independently verified",
+    "Historical weather may not have been known before crash; retrospective analysis only",
+    "No non-crash examples: cannot infer probability of crash occurrence",
+    "Rare fatal class: do not rely on accuracy alone",
+    "Duplicate feature rows may represent distinct crashes; collision IDs unique"
+  ]
+}

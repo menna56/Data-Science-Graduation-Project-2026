@@ -1,0 +1,89 @@
+hospital_name,hospital_type,latitude,longitude,beds,emergency,hospital_id
+Montefiore Medical Center West Campus Moses Division Hospital,hospital,40.8800853,-73.8798439,726,yes,1
+New York City Children's Center Bronx Campus,hospital,40.8464723,-73.8388275,,no,2
+Kirby Forensic Psychiatric Center,hospital,40.7865276,-73.9322574,,no,3
+North Central Bronx Hospital,hospital,40.8803581,-73.8813965,,yes,4
+George Rosenfeld Center for Recovery,hospital,40.7851459,-73.9279094,231,no,5
+Cohen’s Children’s Medical Center,hospital,40.7538889,-73.7083333,202,yes,6
+Lenox Health Greenwich Village,hospital,40.7377778,-74.0008333,,yes,7
+Gracie Square Hospital,hospital,40.7697091,-73.9529748,,no,8
+Rockefeller University Hospital,hospital,40.7620381,-73.9553606,40,no,9
+New York Eye and Ear Infirmary of Mount Sinai,hospital,40.7318799,-73.9845807,,no,10
+Manhattan Eye Ear and Throat Hospital,hospital,40.764233,-73.963647,,no,11
+NYU Langone Outpatient Surgery Center,hospital,40.7464784,-73.9717941,,no,12
+Children's Hospital at Montefiore,hospital,40.8803725,-73.878898,,,13
+Katz Women's Hospital,hospital,40.7543321,-73.7088257,,no,14
+Hospital for Special Surgery,hospital,40.765164,-73.9526899,215,no,15
+Bronx Psychiatric Center,hospital,40.8465453,-73.8399746,,no,16
+New York Presbyterian Alexandra Cohen Hospital for Women and Newborns,hospital,40.7645657,-73.955956,,,17
+Staten Island University Hospital,hospital,40.5880082,-74.0910445,,,18
+Hassenfeild Children's Hospital at NYU Lagone,hospital,40.7458912,-73.9816024,,,19
+Wyckoff Heights Medical Center,hospital,40.704144150000005,-73.91770759237289,350,yes,20
+Staten Island University Hospital South,hospital,40.51708655,-74.19618645785263,,yes,21
+Long Island Jewish Medical Center,hospital,40.75549825,-73.7065790958942,,yes,22
+Staten Island University Hospital,hospital,40.58543795,-74.08476372706863,,yes,23
+Staten Island Children and Youth Day Treatment Center and South Beach Psychiatric Center,hospital,40.58262775,-74.08039382944335,,no,24
+Columbia University Irving Medical Center,hospital,40.841983600000006,-73.94368970717716,,yes,25
+Veteran Affairs New York Harbor Healthcare System,hospital,40.73707015,-73.97689872286153,,yes,26
+NYC Health + Hospitals/Bellevue,hospital,40.7389504,-73.9751960007543,,yes,27
+NYU Langone Health - Tisch Hospital,hospital,40.74230265,-73.9735653999092,,yes,28
+VA New York Harbor Healthcare System Brooklyn Campus,hospital,40.60744055,-74.02372415657672,,yes,29
+Lincoln Hospital,hospital,40.81664755,-73.92447026561891,,yes,30
+NYC Health + Hospitals: South Brooklyn Health,hospital,40.5854595,-73.96487147170009,,yes,31
+NYU Langone Orthopedic Hospital,hospital,40.734394300000005,-73.98299137200733,,no,32
+Maimonides Midwood Community Hospital,hospital,40.613892750000005,-73.94856895361923,134,yes,33
+Mount Sinai Brooklyn,hospital,40.6186724,-73.9429742835031,,yes,34
+Mount Sinai Kravis Children's Hospital,hospital,40.7900587,-73.95384943992295,,,35
+Morgan Stanley Children's Hospital,hospital,40.83975585,-73.94144802512687,299,yes,36
+Jamaica Hospital Medical Center,hospital,40.69375095,-73.7813147810893,,,37
+Manhattan Psychiatric Center,hospital,40.78864315,-73.93038817133504,,no,38
+Elmhurst Hospital,hospital,40.74477475,-73.8856505298811,,yes,39
+NewYork-Presbyterian Brooklyn Methodist Hospital,hospital,40.667837649999996,-73.97914486889292,,yes,40
+The Mount Sinai Hospital,hospital,40.78996445,-73.95322824047045,,yes,41
+Richmond University Medical Center,hospital,40.63612715,-74.10551116909369,300,yes,42
+NewYork-Presbyterian / Weill Cornell Medical Center,hospital,40.764702099999994,-73.9540033012178,,yes,43
+Flushing Hospital Medical Center,hospital,40.75544455,-73.81675869639679,,yes,44
+Long Island Jewish Forest Hills,hospital,40.72903425,-73.85155203538207,312,yes,45
+Saint Albans Community Living Center,hospital,40.689701299999996,-73.7683121923352,,no,46
+Maimonides Medical Center,hospital,40.639420349999995,-73.99810677504294,,yes,47
+Bronx Psychiatric Center,hospital,40.84753875,-73.83974005593802,,no,48
+Calvary Hospital - Bronx Campus,hospital,40.848002300000005,-73.84378188780232,,no,49
+NYC Health + Hospitals/Jacobi,hospital,40.854625299999995,-73.84591428521884,,yes,50
+Jack D. Weiler Hospital—Einstein Campus,hospital,40.849249799999996,-73.84624460191421,431,yes,51
+Zucker Hillside Hospital,hospital,40.751067449999994,-73.71092497790485,,no,52
+Montefiore Medical Center - Wakefield Campus,hospital,40.8932127,-73.86137814067257,,yes,53
+Saint John's Episcopal Hospital,hospital,40.5986876,-73.75346070400573,,yes,54
+Kingsboro Psychiatric Center,hospital,40.65725465,-73.93446600851631,,no,55
+Kings County Hospital Center,hospital,40.6564684,-73.9436744942843,627,yes,56
+Kingsbrook Jewish Medical Center,hospital,40.6598046,-73.93320441668678,,yes,57
+Brookdale Hospital Medical Center,hospital,40.6555721,-73.91075906771457,530,yes,58
+Jamaica Hospital Medical Center,hospital,40.70036655,-73.81649669747404,402,yes,59
+Queens Hospital Center,hospital,40.71770995,-73.80601362085963,,yes,60
+Creedmoor Psychiatric Center,hospital,40.74108065,-73.73070494513121,,no,61
+New York City Children's Center - Queens Campus,hospital,40.74596965,-73.72598829451812,,no,62
+Saint Mary's Hospital for Children,hospital,40.7765984,-73.76903866384203,,no,63
+NewYork-Presbyterian/Queens,hospital,40.7472567,-73.82518656290458,535,yes,64
+Mount Sinai Queens,hospital,40.76810675,-73.92493879376337,235,yes,65
+NYC Health + Hospitals/Woodhull,hospital,40.69933555,-73.94274707573489,388,yes,66
+New York City Children's Center - Brooklyn Campus,hospital,40.67455175,-73.92054423589369,,no,67
+Interfaith Medical Center,hospital,40.678578200000004,-73.93749934402393,287,yes,68
+Brooklyn Hospital Center,hospital,40.6905444,-73.97793280375983,464,yes,69
+Mount Sinai Beth Israel,hospital,40.7331696,-73.98204642213138,799,yes,70
+Memorial Sloan Kettering Cancer Center,hospital,40.7644418,-73.95695491103503,,no,71
+Lenox Hill Hospital,hospital,40.77364275,-73.96086187105126,652,yes,72
+NYC Health + Hospitals/Metropolitan,hospital,40.785037149999994,-73.94497080931619,,yes,73
+Mount Sinai Morningside,hospital,40.805237250000005,-73.96138749411026,,yes,74
+NYC Health + Hospitals/Harlem,hospital,40.8147102,-73.93927818207379,272,yes,75
+NewYork-Presbyterian/Allen Hospital,hospital,40.873278400000004,-73.91286369085762,,yes,76
+James J Peters Veterans Affairs Medical Center,hospital,40.86720035,-73.90551068951713,,yes,77
+Saint Barnabas Hospital,hospital,40.852787649999996,-73.89101275778279,422,yes,78
+BronxCare Hospital Center,hospital,40.84348935,-73.91057354711904,,yes,79
+Bronx-Lebanon Hospital Center Fulton Division,hospital,40.8314156,-73.90317287906956,164,yes,80
+Montefiore Westchester Square Campus,hospital,40.8405262,-73.84845110872702,,yes,81
+University Hospital at Downstate,hospital,40.654927,-73.9444380540242,342,yes,82
+NYU Langone Hospital – Brooklyn,hospital,40.64667325,-74.02090653362373,,yes,83
+NewYork-Presbyterian Lower Manhattan Hospital,hospital,40.710290400000005,-74.00493733064542,132,yes,84
+Mount Sinai West,hospital,40.7697129,-73.9869074215874,,yes,85
+Creedmoor Psychiatric Center,hospital,40.7370564,-73.73024010190525,,,86
+NYC Health + Hospitals/Coler,hospital,40.77040485,-73.94213085176017,,,87
+Carmel Richmond,hospital,40.595530100000005,-74.09068158084017,,,88

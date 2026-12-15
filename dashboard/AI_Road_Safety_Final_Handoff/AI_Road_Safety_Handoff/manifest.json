@@ -1,0 +1,158 @@
+[
+    {
+        "file": "README.md",
+        "size_bytes": 4974
+    },
+    {
+        "file": "documentation/README.md",
+        "size_bytes": 4974
+    },
+    {
+        "file": "data_reports/data_report.json",
+        "size_bytes": 3643
+    },
+    {
+        "file": "model/forest_feature_importance.csv",
+        "size_bytes": 2161
+    },
+    {
+        "file": "model/forest_fitted.joblib",
+        "size_bytes": 54163859
+    },
+    {
+        "file": "model/xgboost_custom_weights_validation_metrics.json",
+        "size_bytes": 1230
+    },
+    {
+        "file": "model/tree_validation_metrics.json",
+        "size_bytes": 1657
+    },
+    {
+        "file": "model/xgboost_weighted_validation_metrics.json",
+        "size_bytes": 1281
+    },
+    {
+        "file": "model/forest_validation_metrics.json",
+        "size_bytes": 1268
+    },
+    {
+        "file": "model/xgboost_tuning_results.csv",
+        "size_bytes": 1205
+    },
+    {
+        "file": "model/xgboost_tuning_results.json",
+        "size_bytes": 3389
+    },
+    {
+        "file": "model/logistic_validation_metrics.json",
+        "size_bytes": 1594
+    },
+    {
+        "file": "model/xgboost_validation_metrics.json",
+        "size_bytes": 1217
+    },
+    {
+        "file": "geospatial/high_risk_areas_map.html",
+        "size_bytes": 1982368
+    },
+    {
+        "file": "geospatial/geospatial_metadata.json",
+        "size_bytes": 985
+    },
+    {
+        "file": "geospatial/hospitals.csv",
+        "size_bytes": 7305
+    },
+    {
+        "file": "geospatial/emergency_route_map.html",
+        "size_bytes": 7215
+    },
+    {
+        "file": "geospatial/emergency_routes.csv",
+        "size_bytes": 271
+    },
+    {
+        "file": "geospatial/accident_hotspots.csv",
+        "size_bytes": 211671
+    },
+    {
+        "file": "geospatial/risk_summary.csv",
+        "size_bytes": 221
+    },
+    {
+        "file": "geospatial/hospital_recommendations.csv",
+        "size_bytes": 457960
+    },
+    {
+        "file": "geospatial/high_risk_areas.csv",
+        "size_bytes": 324250
+    },
+    {
+        "file": "geospatial/nyc_road_network.graphml",
+        "size_bytes": 8868755
+    },
+    {
+        "file": "geospatial/accident_hotspots_map.html",
+        "size_bytes": 3742621
+    },
+    {
+        "file": "model_evaluation/chart_recall.png",
+        "size_bytes": 86790
+    },
+    {
+        "file": "model_evaluation/chart_test_confusion_matrix.png",
+        "size_bytes": 45472
+    },
+    {
+        "file": "model_evaluation/chart_feature_importance.png",
+        "size_bytes": 89121
+    },
+    {
+        "file": "model_evaluation/model_comparison.csv",
+        "size_bytes": 511
+    },
+    {
+        "file": "model_evaluation/severity_levels.json",
+        "size_bytes": 233
+    },
+    {
+        "file": "model_evaluation/chart_confusion_matrices.png",
+        "size_bytes": 126629
+    },
+    {
+        "file": "model_evaluation/chart_overall.png",
+        "size_bytes": 88140
+    },
+    {
+        "file": "model_evaluation/error_by_borough.csv",
+        "size_bytes": 193
+    },
+    {
+        "file": "model_evaluation/chart_precision.png",
+        "size_bytes": 87678
+    },
+    {
+        "file": "model_evaluation/error_by_time_of_day.csv",
+        "size_bytes": 171
+    },
+    {
+        "file": "model_evaluation/model_checks.csv",
+        "size_bytes": 618
+    },
+    {
+        "file": "model_evaluation/chart_severity_levels.png",
+        "size_bytes": 55973
+    },
+    {
+        "file": "model_evaluation/kpis.csv",
+        "size_bytes": 382
+    },
+    {
+        "file": "model_evaluation/final_test_results.csv",
+        "size_bytes": 143
+    },
+    {
+        "file": "model_evaluation/chart_f1.png",
+        "size_bytes": 85215
+    }
+]
