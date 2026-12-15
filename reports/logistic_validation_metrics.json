@@ -1,0 +1,95 @@
+{
+  "model": "Logistic Regression",
+  "owner": "Menna",
+  "sklearn_version": "1.8.0",
+  "best_params": {
+    "classifier__C": 1.0129197956845732,
+    "classifier__class_weight": {
+      "0": 1,
+      "1": 1.5,
+      "2": 10
+    }
+  },
+  "cv_macro_f1": 0.3597,
+  "baseline_validation": {
+    "model": "baseline",
+    "macro_f1": 0.1737,
+    "balanced_accuracy": 0.3553,
+    "recall_per_class": {
+      "no injury": 0.1259,
+      "injury": 0.2374,
+      "fatal": 0.7027
+    },
+    "confusion_matrix": [
+      [
+        1114,
+        1848,
+        5883
+      ],
+      [
+        611,
+        1384,
+        3836
+      ],
+      [
+        5,
+        6,
+        26
+      ]
+    ]
+  },
+  "tuned_train": {
+    "model": "tuned - train",
+    "macro_f1": 0.3608,
+    "balanced_accuracy": 0.3614,
+    "recall_per_class": {
+      "no injury": 0.7192,
+      "injury": 0.365,
+      "fatal": 0.0
+    },
+    "confusion_matrix": [
+      [
+        29353,
+        11462,
+        0
+      ],
+      [
+        15204,
+        8740,
+        0
+      ],
+      [
+        101,
+        56,
+        0
+      ]
+    ]
+  },
+  "tuned_validation": {
+    "model": "tuned - validation",
+    "macro_f1": 0.356,
+    "balanced_accuracy": 0.3565,
+    "recall_per_class": {
+      "no injury": 0.6591,
+      "injury": 0.4102,
+      "fatal": 0.0
+    },
+    "confusion_matrix": [
+      [
+        5830,
+        3015,
+        0
+      ],
+      [
+        3439,
+        2392,
+        0
+      ],
+      [
+        24,
+        13,
+        0
+      ]
+    ]
+  }
+}

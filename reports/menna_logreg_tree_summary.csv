@@ -1,0 +1,6 @@
+model,train_macro_f1,val_macro_f1,gap,val_balanced_acc,val_recall_injury,val_recall_fatal
+Dummy (most frequent),0.2574,0.2503,0.0071,0.3333,0.0,0.0
+LogReg baseline,0.2962,0.1737,0.1225,0.3553,0.2374,0.7027
+LogReg tuned,0.3608,0.356,0.0048,0.3565,0.4102,0.0
+Tree baseline,0.9994,0.3402,0.6592,0.3405,0.4025,0.0
+Tree tuned,0.383,0.3592,0.0238,0.3598,0.4636,0.0

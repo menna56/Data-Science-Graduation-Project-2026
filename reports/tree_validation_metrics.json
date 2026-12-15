@@ -1,0 +1,97 @@
+{
+  "model": "Decision Tree",
+  "owner": "Menna",
+  "sklearn_version": "1.8.0",
+  "best_params": {
+    "classifier__min_samples_leaf": 20,
+    "classifier__max_depth": 5,
+    "classifier__criterion": "gini",
+    "classifier__class_weight": {
+      "0": 1,
+      "1": 1.5,
+      "2": 10
+    }
+  },
+  "cv_macro_f1": 0.3612,
+  "baseline_validation": {
+    "model": "baseline",
+    "macro_f1": 0.3402,
+    "balanced_accuracy": 0.3405,
+    "recall_per_class": {
+      "no injury": 0.6189,
+      "injury": 0.4025,
+      "fatal": 0.0
+    },
+    "confusion_matrix": [
+      [
+        5474,
+        3362,
+        9
+      ],
+      [
+        3480,
+        2347,
+        4
+      ],
+      [
+        21,
+        16,
+        0
+      ]
+    ]
+  },
+  "tuned_train": {
+    "model": "tuned - train",
+    "macro_f1": 0.383,
+    "balanced_accuracy": 0.3784,
+    "recall_per_class": {
+      "no injury": 0.6868,
+      "injury": 0.4229,
+      "fatal": 0.0255
+    },
+    "confusion_matrix": [
+      [
+        28031,
+        12758,
+        26
+      ],
+      [
+        13802,
+        10126,
+        16
+      ],
+      [
+        92,
+        61,
+        4
+      ]
+    ]
+  },
+  "tuned_validation": {
+    "model": "tuned - validation",
+    "macro_f1": 0.3592,
+    "balanced_accuracy": 0.3598,
+    "recall_per_class": {
+      "no injury": 0.6157,
+      "injury": 0.4636,
+      "fatal": 0.0
+    },
+    "confusion_matrix": [
+      [
+        5446,
+        3390,
+        9
+      ],
+      [
+        3123,
+        2703,
+        5
+      ],
+      [
+        21,
+        16,
+        0
+      ]
+    ]
+  }
+}
