@@ -1,0 +1,12 @@
+# Python 3.11
+scikit-learn==1.8.0
+pandas
+numpy
+scipy
+joblib
+matplotlib
+geopandas
+osmnx
+networkx
+folium
+pytest
